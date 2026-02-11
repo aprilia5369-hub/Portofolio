@@ -1,0 +1,111 @@
+/* ===== EXISTING STYLE ===== */
+body {
+    font-family: Arial;
+    background: #f2f6fc;
+    margin: 0;
+}
+
+.container {
+    width: 700px;
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2, h3 {
+    color: #1e88e5;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+.foto-box {
+    text-align: center;
+}
+
+.foto-box img {
+    width: 120px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    margin-top: 20px;
+}
+
+.btn button {
+    background: #1e88e5;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background: #1565c0;
+}
+
+.btn a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #555;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e0e6f1;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+    position: relative;
+    max-width: 100%;
+    padding: 16px 30px;
+    height: 60px;
+}
+
+/* KEMBALI - POJOK KIRI */
+.nav-back {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e88e5;
+    text-decoration: none;
+}
+
+.nav-back:hover {
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+/* JUDUL - TENGAH */
+.nav-title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e88e5;
+}
+
+/* JARAK FORM */
+.container {
+    margin-top: 25px;
+}
